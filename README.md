@@ -25,8 +25,6 @@ The scripts currently expect the released data, including:
 
 - row-resolved dF/F time series and session metadata;
 - processed FaceMap facial-motion and pupil traces;
-- standardized 100-row depth profiles and session/animal indices;
-- compact plot-ready NPZ and CSV files used by the figure renderers.
 
 The large two-dimensional prism movies are not included because of their size.
 They are available from the authors on reasonable request.
