@@ -1,0 +1,34 @@
+{
+  "input": "A:\\Data\\Figure 2\\Fig2_clustering_profiles.npy",
+  "profiles": "50472 snapshots x 100 rows; previous-five-row extrapolated and dataset-row z-scored",
+  "representations": {
+    "full": 100,
+    "pca_fit": 20,
+    "pca_clustering": 5,
+    "signed_split_nmf_rank": 5,
+    "nmf_curve_ranks": [1, 20]
+  },
+  "kmeans": {
+    "k_values": [2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "algorithm": "Lloyd",
+    "n_init": 50,
+    "seed": "K*1009"
+  },
+  "silhouette": {
+    "animal_balanced_snapshots": 5000,
+    "repeats": 10,
+    "sampling": "without replacement"
+  },
+  "boundary_bootstrap": {
+    "draws": 5000,
+    "unit": "animal",
+    "cluster_assignments_refitted": false,
+    "motif_strength_ratio": 0.35,
+    "post_average_profile_zscore": false,
+    "evidence_sigma_rows": 1.25,
+    "probability_sigma_rows": 1.5,
+    "minimum_peak_separation_rows": 8,
+    "stability_window_rows": 3
+  },
+  "random_seed": 0
+}

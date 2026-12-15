@@ -1,0 +1,23 @@
+{
+  "datasets": {
+    "spontaneous": {
+      "label": "Spont.",
+      "preproc_root": "D:/data/preprocessed/spontaneous",
+      "raw_root": "D:/data/raw/spontaneous",
+      "type_order": 0
+    },
+    "airpuff": {
+      "label": "Airpuff",
+      "preproc_root": "D:/data/preprocessed/airpuff",
+      "raw_root": "D:/data/raw/airpuff",
+      "type_order": 1
+    },
+    "social": {
+      "label": "Social",
+      "preproc_root": "D:/data/preprocessed/social",
+      "raw_root": "D:/data/raw/social",
+      "type_order": 2
+    }
+  },
+  "mutant_animals": ["1423", "1424", "1435", "1437", "1454"]
+}
