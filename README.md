@@ -2,6 +2,7 @@
 
 This repository contains the preprocessing, quantitative analysis, and figure
 rendering code used for the accompanying laminar ACh imaging study.
+https://doi.org/10.64898/2026.12.17.774984
 
 ## Repository structure
 
